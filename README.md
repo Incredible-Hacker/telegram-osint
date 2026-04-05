@@ -18,8 +18,8 @@ A professional, real-time Terminal User Interface (TUI) for monitoring Telegram 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/telegram-osint-monitor.git
-cd telegram-osint-monitor
+git clone https://github.com/IncredibleHacker/telegram-osint.git
+cd telegram-osint
 ```
 
 ### 2. Install Dependencies
