@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Telegram Sessions
+*.session
+*.session-journal
+
+# Project Specific
+targets.txt
+telegram_status_log.txt
+
+# OS Specific
+.DS_Store
+Thumbs.db
