@@ -2,3 +2,4 @@ telethon
 python-dotenv
 rich
 asyncio
+ 
